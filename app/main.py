@@ -13,6 +13,8 @@ from app.api.routes import (
 )
 from app.core.limiter import limiter
 
+import utils.transport
+import utils.session
 app = FastAPI(
     title="Sharp Ai",
     description="API for argumentation combat training and topic generation.",
